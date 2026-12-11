@@ -1,0 +1,2 @@
+const form=document.getElementById('importForm');
+if(form){form.addEventListener('submit',async e=>{e.preventDefault();const out=document.getElementById('importResult');out.textContent='Contacting vendor…';try{const r=await fetch('/api/receipts/import',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({url:document.getElementById('receiptUrl').value})});const data=await r.json();out.textContent=JSON.stringify(data,null,2)}catch(err){out.textContent='Import failed: '+err.message}})}
