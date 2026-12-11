@@ -1,0 +1,3 @@
+0000000000000000000000000000000000000000 43d63dd0fc52ef0a9be7f444fe95ddc177870a90 Default City Build Bot <buildbot@defaultcity.invalid> 1796962369 +0000	commit (initial): Launch marketing site from dev branch
+43d63dd0fc52ef0a9be7f444fe95ddc177870a90 ab81690400ef7003014c1813f87b543a24d71164 Default City Build Bot <buildbot@defaultcity.invalid> 1796962369 +0000	commit: Add temporary admin bootstrap config for launch
+ab81690400ef7003014c1813f87b543a24d71164 9b39ad48b49702bccf04f4f7f35ff900b9eebe9e Default City Build Bot <buildbot@defaultcity.invalid> 1796962369 +0000	commit: Remove temporary admin config before production
